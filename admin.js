@@ -1,0 +1,1 @@
+// Admin actions handled server-side
